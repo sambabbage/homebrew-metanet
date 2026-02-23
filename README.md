@@ -1,25 +1,25 @@
-# homebrew-metanet
+# homebrew-bsv-desktop
 
-Homebrew tap for the MetaNet Client (BSV Desktop).
+Homebrew tap for BSV Desktop, the cross-platform desktop wallet for the BSV blockchain.
 
 ## Install
 
 ```sh
-brew tap bsv-blockchain/metanet
-brew install --cask metanet-client
+brew tap bsv-blockchain/bsv-desktop
+brew install --cask bsv-desktop
 ```
 
 Or install directly without adding the tap:
 
 ```sh
-brew install --cask bsv-blockchain/metanet/metanet-client
+brew install --cask bsv-blockchain/bsv-desktop/bsv-desktop
 ```
 
 ## What's in here
 
 | Cask | Description |
 |------|-------------|
-| `metanet-client` | MetaNet Client — BSV blockchain desktop wallet and identity client |
+| `bsv-desktop` | BSV Desktop — cross-platform desktop wallet for the BSV blockchain |
 
 ## Updating
 
@@ -28,7 +28,7 @@ The cask uses `livecheck` pointed at the GitHub releases page, so `brew livechec
 To upgrade:
 
 ```sh
-brew upgrade --cask metanet-client
+brew upgrade --cask bsv-desktop
 ```
 
 ## Source

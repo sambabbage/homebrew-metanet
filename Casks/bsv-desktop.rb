@@ -1,4 +1,4 @@
-cask "metanet-client" do
+cask "bsv-desktop" do
   arch arm: "arm64", intel: "x64"
 
   version "2.0.6"
@@ -11,12 +11,12 @@ cask "metanet-client" do
   end
 
   url "https://github.com/bsv-blockchain/bsv-desktop/releases/download/v#{version}/BSV-Desktop-#{version}-#{arch}-mac.dmg"
-  name "MetaNet Client"
-  desc "BSV blockchain desktop wallet and identity client"
-  homepage "https://getmetanet.com"
+  name "BSV Desktop"
+  desc "Cross-platform desktop wallet for the BSV blockchain"
+  homepage "https://github.com/bsv-blockchain/bsv-desktop"
 
   livecheck do
-    url "https://github.com/bsv-blockchain/bsv-desktop/releases/latest"
+    url :homepage
     strategy :github_latest
   end
 
